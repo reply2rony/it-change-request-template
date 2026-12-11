@@ -1,0 +1,13 @@
+change_id,title,category,requested_by,requested_date,impact,risk,status,approver,planned_date,completed_date,priority,note
+CHG-001,Sample: apply operating system security updates to file server,Server,Sample: IT Support,2026-12-01,Medium,Low,Completed,Sample: IT Manager,2026-12-03,2026-12-03,Medium,"Sample: updates applied, server restarted, file service tested."
+CHG-002,Sample: replace office Wi-Fi access point in the main hall,Network,Sample: Network Admin,2026-12-02,Medium,Medium,Approved,Sample: IT Manager,2026-12-12,,High,Sample: approved; change window is after office hours.
+CHG-003,Sample: upgrade accounting software to the new version,Software,Sample: Accounts Lead,2026-12-03,High,High,Scheduled,Sample: IT Manager,2026-12-14,,High,"Sample: high impact and high risk — test first, rollback plan written."
+CHG-004,Sample: add a second backup drive to the backup server,Hardware,Sample: IT Support,2026-12-04,Low,Low,Requested,,2026-12-15,,Low,Sample: waiting for assessment; no approver yet.
+CHG-005,Sample: change the Wi-Fi password for the guest network,Security,Sample: IT Manager,2026-12-05,Low,Low,Completed,Sample: IT Manager,2026-12-06,2026-12-06,Medium,Sample: new password shared with front desk only.
+CHG-006,Sample: move the weekly backup to a new time slot,Process,Sample: IT Support,2026-12-06,Low,Low,In Progress,Sample: IT Manager,2026-12-11,,Medium,Sample: first backup in the new slot runs tonight.
+CHG-007,Sample: open a firewall port for the new printer,Network,Sample: Network Admin,2026-12-07,Medium,Medium,Rejected,Sample: IT Manager,2026-12-10,,Medium,Sample: rejected — the printer works without the port; no reason to open it.
+CHG-008,Sample: replace a failing hard drive in the mail server,Server,Sample: IT Support,2026-12-08,High,Medium,Scheduled,Sample: IT Manager,2026-12-13,,High,Sample: spare drive ordered; mail service will pause during the swap.
+CHG-009,Sample: update the antivirus software on all office computers,Security,Sample: IT Support,2026-12-09,Medium,Low,Approved,,2026-12-16,,Medium,Sample: approved but no approver name recorded — fix the log before starting.
+CHG-010,Sample: add a new user group for the field team,Software,Sample: Team Lead,2026-12-10,Low,Low,Requested,,2026-12-18,,Low,Sample: request only; impact and risk still to be assessed.
+CHG-011,Sample: upgrade the office router firmware,Network,Sample: Network Admin,2026-12-10,High,High,Requested,,2026-12-20,,High,Sample: high impact and high risk — needs a second approver and a tested rollback.
+CHG-012,Sample: retire the old shared printer,Hardware,Sample: Admin,2026-12-11,Low,Low,Requested,,2026-12-19,,Low,Sample: planned date is after the new printer is confirmed working.
